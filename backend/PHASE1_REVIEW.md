@@ -338,3 +338,4 @@ Current validation status:
 - The leaderboard ranks by total completed-attempt points, then average accuracy, then email. The current implementation does not apply a minimum-attempt threshold.
 - Production security settings are not part of this Phase 1 implementation. The existing settings still use development configuration such as `DEBUG=True`, an in-file development secret key, empty `ALLOWED_HOSTS`, and development CORS origins.
 - No production deployment configuration was created.
+

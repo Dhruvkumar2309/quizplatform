@@ -1,4 +1,3 @@
-from django.contrib.auth import authenticate
 from rest_framework import serializers
 
 from django.contrib.auth.models import User
@@ -44,10 +43,9 @@ class LoginSerializer(serializers.Serializer):
     password = serializers.CharField(write_only=True)
 
     def validate(self, attrs):
-        user = authenticate(username=attrs['email'], password=attrs['password'])
-        if not user:
+        email = attrs['email'].strip().casefold()
+        user = User.objects.filter(email__iexact=email).first()
+        if not user or not user.is_active or not user.check_password(attrs['password']):
             raise serializers.ValidationError('Invalid email or password.')
-        if not user.is_active:
-            raise serializers.ValidationError('This account is inactive.')
         attrs['user'] = user
         return attrs

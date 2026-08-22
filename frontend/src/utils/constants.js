@@ -1,14 +1,15 @@
-export const APP_NAME = 'Gujarat GK'
+export const APP_NAME = 'QuizSphere'
 export const STUDENT_NAV_ITEMS = [
   { label: 'Dashboard', to: '/student/dashboard', icon: '⌂' },
   { label: 'Start quiz', to: '/student/dashboard', icon: '◈' },
-  { label: 'Performance', to: '/student/dashboard', icon: '↗' },
+  { label: 'Leaderboard', to: '/student/leaderboard', icon: '↗' },
 ]
 export const ADMIN_NAV_ITEMS = [
-  { label: 'Overview', to: '/admin/dashboard' },
-  { label: 'Students', to: '/admin/dashboard' },
-  { label: 'Questions', to: '/admin/dashboard' },
-  { label: 'Categories', to: '/admin/dashboard' },
-  { label: 'Attempts', to: '/admin/dashboard' },
-  { label: 'Reports', to: '/admin/dashboard' },
+  { label: 'Dashboard', to: '/admin/dashboard' },
+  { label: 'Students', to: '/admin/students' },
+  { label: 'Categories', to: '/admin/categories' },
+  { label: 'Questions', to: '/admin/questions' },
+  { label: 'Attempts', to: '/admin/attempts' },
+  { label: 'Analytics', to: '/admin/analytics' },
+  { label: 'Import questions', to: '/admin/questions' },
 ]

@@ -9,7 +9,7 @@ export default function StudentLayout() {
   return (
     <div className="app-shell student-shell">
       <header className="topbar">
-        <Link className="brand" to="/student/dashboard"><span className="brand-mark">G</span>{APP_NAME}</Link>
+        <Link className="brand" to="/"><span className="brand-mark">Q</span>{APP_NAME}</Link>
         <nav className="top-nav" aria-label="Student navigation">
           {STUDENT_NAV_ITEMS.map((item) => <Link className={location.pathname === item.to ? 'active' : ''} to={item.to} key={item.label}><span>{item.icon}</span>{item.label}</Link>)}
         </nav>
